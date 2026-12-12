@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/691632042377154731/5ba39ae52f2a44a090e2a20cfc6ea3f2/artifacts
+end_time: 1797081870515
+entry_point_name: ''
+experiment_id: '691632042377154731'
+lifecycle_stage: active
+run_id: 5ba39ae52f2a44a090e2a20cfc6ea3f2
+run_name: entertaining-frog-32
+run_uuid: 5ba39ae52f2a44a090e2a20cfc6ea3f2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797081861892
+status: 3
+tags: []
+user_id: runner

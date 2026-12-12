@@ -1,0 +1,42 @@
+digest: f42dcce0
+name: dataset
+profile: '{"num_rows": 1405, "num_elements": 63225}'
+schema: '{"mlflow_colspec": [{"type": "long", "name": "gender", "required": true},
+  {"type": "long", "name": "SeniorCitizen", "required": true}, {"type": "long", "name":
+  "Partner", "required": true}, {"type": "long", "name": "Dependents", "required":
+  true}, {"type": "double", "name": "tenure", "required": true}, {"type": "long",
+  "name": "PhoneService", "required": true}, {"type": "long", "name": "PaperlessBilling",
+  "required": true}, {"type": "double", "name": "MonthlyCharges", "required": true},
+  {"type": "double", "name": "TotalCharges", "required": true}, {"type": "long", "name":
+  "MultipleLines_No", "required": true}, {"type": "long", "name": "MultipleLines_No_phone_service",
+  "required": true}, {"type": "long", "name": "MultipleLines_Yes", "required": true},
+  {"type": "long", "name": "InternetService_DSL", "required": true}, {"type": "long",
+  "name": "InternetService_Fiber_optic", "required": true}, {"type": "long", "name":
+  "InternetService_No", "required": true}, {"type": "long", "name": "OnlineSecurity_No",
+  "required": true}, {"type": "long", "name": "OnlineSecurity_No_internet_service",
+  "required": true}, {"type": "long", "name": "OnlineSecurity_Yes", "required": true},
+  {"type": "long", "name": "OnlineBackup_No", "required": true}, {"type": "long",
+  "name": "OnlineBackup_No_internet_service", "required": true}, {"type": "long",
+  "name": "OnlineBackup_Yes", "required": true}, {"type": "long", "name": "DeviceProtection_No",
+  "required": true}, {"type": "long", "name": "DeviceProtection_No_internet_service",
+  "required": true}, {"type": "long", "name": "DeviceProtection_Yes", "required":
+  true}, {"type": "long", "name": "TechSupport_No", "required": true}, {"type": "long",
+  "name": "TechSupport_No_internet_service", "required": true}, {"type": "long", "name":
+  "TechSupport_Yes", "required": true}, {"type": "long", "name": "StreamingTV_No",
+  "required": true}, {"type": "long", "name": "StreamingTV_No_internet_service", "required":
+  true}, {"type": "long", "name": "StreamingTV_Yes", "required": true}, {"type": "long",
+  "name": "StreamingMovies_No", "required": true}, {"type": "long", "name": "StreamingMovies_No_internet_service",
+  "required": true}, {"type": "long", "name": "StreamingMovies_Yes", "required": true},
+  {"type": "long", "name": "Contract_Month_to_month", "required": true}, {"type":
+  "long", "name": "Contract_One_year", "required": true}, {"type": "long", "name":
+  "Contract_Two_year", "required": true}, {"type": "long", "name": "PaymentMethod_Bank_transfer_automatic",
+  "required": true}, {"type": "long", "name": "PaymentMethod_Credit_card_automatic",
+  "required": true}, {"type": "long", "name": "PaymentMethod_Electronic_check", "required":
+  true}, {"type": "long", "name": "PaymentMethod_Mailed_check", "required": true},
+  {"type": "long", "name": "tenure_group_0_12", "required": true}, {"type": "long",
+  "name": "tenure_group_13_24", "required": true}, {"type": "long", "name": "tenure_group_25_48",
+  "required": true}, {"type": "long", "name": "tenure_group_49_60", "required": true},
+  {"type": "long", "name": "tenure_group_61plus", "required": true}]}'
+source: '{"tags": {"mlflow.user": "runner", "mlflow.source.name": "modelling.py",
+  "mlflow.source.type": "LOCAL", "mlflow.source.git.commit": "1d7bc056a7b9decb2bcb6d050c525c110ac02e03"}}'
+source_type: code
