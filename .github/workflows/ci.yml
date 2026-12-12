@@ -71,7 +71,7 @@ jobs:
       - name: Build Docker Model
         run: |
           export MLFLOW_TRACKING_URI=file://${{ github.workspace }}/mlruns
-          mlflow models build-docker --model-uri "runs:/${{ env.RUN_ID }}/model" --name "${{ env.IMAGE_NAME }}"
+          mlflow models build-docker --env-manager local --model-uri "runs:/${{ env.RUN_ID }}/model" --name "${{ env.IMAGE_NAME }}"
 
       - name: Log in to Docker Hub
         uses: docker/login-action@v3
